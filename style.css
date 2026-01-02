@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #408aa2, #7a56c2, #c255b7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgb(76, 171, 222);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 18px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(121, 128, 125, 0.904);
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.mood-buttons {
+  margin: 20px 0;
+}
+
+.mood-buttons button {
+  background: rgb(187, 119, 181);
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.mood-buttons button:hover {
+  transform: scale(1.1);
+  background: rgb(152, 159, 162);
+}
+
+.bubble {
+  background: rgba(235, 230, 230, 0.859);
+  padding: 15px;
+  border-radius: 14px;
+  margin-top: 15px;
+  min-height: 60px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Bubble Background */
+.bubbles {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.bubbles span {
+  position: absolute;
+  bottom: -50px;
+  width: 40px;
+  height: 40px;
+  background: rgb(213, 221, 231);
+  border-radius: 50%;
+  animation: rise 10s infinite ease-in;
+}
+
+/* Different sizes & speeds */
+.bubbles span:nth-child(1) { left: 10%; animation-duration: 8s; width: 20px; height: 20px; }
+.bubbles span:nth-child(2) { left: 20%; animation-duration: 12s; }
+.bubbles span:nth-child(3) { left: 30%; animation-duration: 10s; width: 25px; height: 25px; }
+.bubbles span:nth-child(4) { left: 40%; animation-duration: 14s; }
+.bubbles span:nth-child(5) { left: 50%; animation-duration: 9s; width: 15px; height: 15px; }
+.bubbles span:nth-child(6) { left: 60%; animation-duration: 11s; }
+.bubbles span:nth-child(7) { left: 70%; animation-duration: 13s; width: 30px; height: 30px; }
+.bubbles span:nth-child(8) { left: 80%; animation-duration: 7s; }
+.bubbles span:nth-child(9) { left: 90%; animation-duration: 15s; }
+.bubbles span:nth-child(10){ left: 25%; animation-duration: 10s; }
+.bubbles span:nth-child(11) { left: 10%; animation-duration: 8s; width: 20px; height: 20px; }
+.bubbles span:nth-child(12) { left: 20%; animation-duration: 12s; }
+.bubbles span:nth-child(13) { left: 30%; animation-duration: 10s; width: 25px; height: 25px; }
+.bubbles span:nth-child(14) { left: 40%; animation-duration: 14s; }
+.bubbles span:nth-child(15) { left: 50%; animation-duration: 9s; width: 15px; height: 15px; }
+.bubbles span:nth-child(16) { left: 60%; animation-duration: 11s; }
+.bubbles span:nth-child(17) { left: 70%; animation-duration: 13s; width: 30px; height: 30px; }
+.bubbles span:nth-child(18) { left: 80%; animation-duration: 7s; }
+.bubbles span:nth-child(19) { left: 90%; animation-duration: 15s; }
+.bubbles span:nth-child(20){ left: 25%; animation-duration: 10s; }
+
+@keyframes rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}

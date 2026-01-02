@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood-Based Motivation AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bubbles">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+  <div class="container">
+  
+
+    <h1>🌸 Daily Affirmation</h1>
+    <p id="affirmation"></p>
+
+    <div class="mood-buttons">
+      <button onclick="generateText('Sad')">😞 Sad</button>
+      <button onclick="generateText('Stressed')">😤 Stressed</button>
+      <button onclick="generateText('Neutral')">😐 Neutral</button>
+      <button onclick="generateText('Happy')">😊 Happy</button>
+      <button onclick="generateText('Motivated')">🔥 Motivated</button>
+    </div>
+    
+
+    <div class="chat-box">
+      <div id="output" class="bubble">
+        Click an emoji to get motivation 💖
+
+
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
